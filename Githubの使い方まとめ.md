@@ -27,7 +27,7 @@ $ git status
 
 #### 個人用ブランチに修正を加えてリモートに反映させる
 ```bash
-$ git add YOUR_NEW_FILE # 自分のコミットをステージにのせる
+$ git add YOUR_NEW_FILE # 新ファイル、もしくは修正したファイルをステージにのせる
 $ git commit -m "YOUR_COMMENT" # ブランチにコメント付きでコミットする
 $ git push origin YOUR_BRANCH # 現在の自分のブランチ情報をリモートに送ってリモートのブランチを更新する
 ```
