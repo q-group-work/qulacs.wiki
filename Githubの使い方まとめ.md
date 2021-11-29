@@ -40,7 +40,7 @@ $ git push origin YOUR_BRANCH # 現在の自分のブランチ情報をリモー
 
 ### Git/Githubの運用ルール
 本グループワークでGit/GitHubを使う上でのルール。随時更新。
-- `master`ブランチからチェックアウトした`機能追加ブランチ`(`feature/NEW_FUNCTION`という形式)から、さらに個々人がチェックアウトした`YOUR_NAME/YOUR_JOB`ブランチで作業する
+- `master`ブランチからチェックアウトした`機能追加ブランチ`(`feature/NEW_FUNCTION`みたいな形式)から、さらに個々人がチェックアウトした`YOUR_NAME/YOUR_JOB`ブランチで作業する
   - `YOUR_NAME/YOUR_JOB`ブランチ以外では作業しない。それ以外のブランチには`commit`も`push`もしない。
   - 作業が捗るようであれば個々人がいくらブランチを作っても構わない。
 - `YOUR_NAME/YOUR_JOB`での個々人の開発が終わったら`YOUR_NAME/YOUR_JOB`ブランチから`feature/NEW_FUNCTION`ブランチに向けて開発者がPRを出す。
