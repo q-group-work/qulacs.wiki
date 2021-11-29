@@ -32,7 +32,7 @@ $ git commit -m "YOUR_COMMENT" # ブランチにコメント付きでコミッ�
 $ git push origin YOUR_BRANCH # 現在の自分のブランチ情報をリモートに送ってリモートのブランチを更新する
 ```
 
-### 参考文献
+### 参考サイト
 - https://backlog.com/ja/git-tutorial/
   - 楽に読める。これだけでも十分だと思う
 - http://git-scm.com/book/ja/v2
@@ -41,10 +41,12 @@ $ git push origin YOUR_BRANCH # 現在の自分のブランチ情報をリモー
 ### Git/Githubの運用ルール
 本グループワークでGit/GitHubを使う上でのルール。随時更新。
 - `master`ブランチからチェックアウトした`機能追加ブランチ`(`feature/NEW_FUNCTION`みたいな形式)から、さらに個々人がチェックアウトした`YOUR_NAME/YOUR_JOB`ブランチで作業する
-  - `YOUR_NAME/YOUR_JOB`ブランチ以外では作業しない。それ以外のブランチには`commit`も`push`もしない。
-  - 作業が捗るようであれば個々人がいくらブランチを作っても構わない。
+  - 基本的には`YOUR_NAME/YOUR_JOB`ブランチのみで作業する。
+  - 作業が捗るようであれば個々人がいくらブランチを作っても構わないが、最終的には`YOUR_NAME/YOUR_JOB`ブランチに成果物が残るようにする。
 - `YOUR_NAME/YOUR_JOB`での個々人の開発が終わったら`YOUR_NAME/YOUR_JOB`ブランチから`feature/NEW_FUNCTION`ブランチに向けて開発者がPRを出す。
-  - 全員がレビューして全員が`LGTM`したら、開発者自身がPRをmergeする。
+  - 全員がレビューして`LGTM`したら、開発者自身がPRをmergeする。
+    - コードに対しての質問や指摘はできるだけカジュアルに行う。心理的障壁はもうけない。
+    - 修正は`YOUR_NAME/YOUR_JOB`ブランチに新たにcommitしてpushする。
   - mergeしたブランチはGitHubからdeleteする。
 - 進んでしまった`feature/NEW_FUNCTION`ブランチに追随したほうが開発が捗るときは他ブランチから自ブランチへの`merge`や`rebase`を行ってもいい。
   - `merge`や`rebase`の機能を理解していることが前提。
